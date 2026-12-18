@@ -1,16 +1,16 @@
-## Hi there 👋
+# Howdy, I'm Brian-Hill-760 🌱
 
-<!--
-**Brian-Hill-760/Brian-Hill-760** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · Italian & Finnish
 
-Here are some ideas to get you started:
+> Hey folks! Network engineer • HTML & CSS • Estonian & Ukrainian • films
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning Greek and Bulgarian
+- 💬 Ask me about web performance
+- 🔭 Currently building a browser extension
+- Rust, Haskell, Lua, C, Java & Kotlin
+- Never far from skiing
+- Always up for a good book recommendation
+- ⚡ My side projects have side projects.
+- web performance
+- Python
+- Linux
